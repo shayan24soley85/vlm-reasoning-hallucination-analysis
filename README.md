@@ -110,5 +110,4 @@ To diagnose _why_ reasoning and self-correction fail without cherry-picking, we 
 ---
 
 ## Acknowledgments
-
-AI coding and writing assistance (Google Gemini) was used during this project for drafting experiment scripts, generating visualization code, and structuring documentation. All experimental runs, prompt iterations, result verification, and final repository reviews were conducted and validated by the author.
+I used Google Gemini as an AI assistant for code scaffolding, plotting, and documentation throughout this project. All experiments were run, inspected, and verified by me.
