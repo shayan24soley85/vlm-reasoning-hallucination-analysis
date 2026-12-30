@@ -1,0 +1,31 @@
+sample_id,bucket,error_category,gt,exp1_pred,exp2_pred,exp3_pred,notes,query
+26,SC_Regression (Exp2->Exp3 R->W),Target-Type Mismatch,Better off,72,Better off,88%,Changed 'Better off' to summed percentage '88%',What's the most popular answer?
+63,SC_Regression (Exp2->Exp3 R->W),Self-Contradiction,No,Yes,No,Yes,"Computed 262 < 348 correctly, then flipped No -> Yes",Are the number of deaths per 100000 in 2002 in Slovenia more than that of Costa Rica and Colombia combined?
+98,SC_Regression (Exp2->Exp3 R->W),Reasoning / Arithmetic,33,33,33,221%,Summed percentages across demographic rows to 221%,How many waited in Total for 10mins?
+168,SC_Regression (Exp2->Exp3 R->W),Visual Perception & Counting,2,2,2,3,Hallucinated a 3rd topic at 3% ('Comedy'),How many topics are 3% popular?
+194,SC_Regression (Exp2->Exp3 R->W),Visual Perception & Counting,2011,2019,2019,"The data does not provide a specific year; therefore, it cannot be determined which year's data is represented.",Missed year in chart metadata and refused to answer,What year is represented in this data?
+200,SC_Regression (Exp2->Exp3 R->W),Self-Contradiction,Yes,No,Yes,No,"Computed 77,846 > 59,060 correctly, then flipped Yes -> No",Is the sum value Poor sanitation and No access to hand-washing facility more then Unsafe water source?
+243,SC_Regression (Exp2->Exp3 R->W),Self-Contradiction,Yes,Yes,Yes,No,"Computed median 13.0 > avg 11.85, then flipped Yes -> No",Is the median value of all the bars greater than the average of leftmost and rightmost bars?
+210,CoT_Regression (Exp1->Exp2 R->W),Target-Type Mismatch,Gray,Gray,No choice,No choice,"Identified light gray, but output category 'No choice'",Which colored segment is the tiniest?
+148,CoT_Regression (Exp1->Exp2 R->W),Visual Perception & Counting,5,5,4,4,Counted 4 colored bars instead of 5,How many color bars are shown in the graph?
+182,CoT_Regression (Exp1->Exp2 R->W),Target-Type Mismatch,5.32,5.32,Libya,Libya,"Found 5.32%, but output country label 'Libya'",Which is the second largest bar value in the graph?
+156,CoT_Regression (Exp1->Exp2 R->W),Target-Type Mismatch,Pink,Pink,South Eastern Asia,South Eastern Asia,"Identified pink bar, but output region 'South Eastern Asia'",Which color bar represents the highest value in the graph?
+96,CoT_Regression (Exp1->Exp2 R->W),Formatting / Unit Mismatch,1,1,1 GPI,1 GPI,Output '1 GPI' instead of numeric '1',What is the value of Slovenia in the graph?
+106,CoT_Regression (Exp1->Exp2 R->W),Target-Type Mismatch,Yes,Yes,Ghana,Yes,"Compared 216 > 197, but output 'Ghana' instead of 'Yes'",Is the value of Ghana more then Vietnam in Tuberculosis cases?
+225,CoT_Regression (Exp1->Exp2 R->W),Reasoning / Arithmetic,1125,1125,The given data points do not match the calculated totals. Therefore,1244,"Read 1125, then overcomplicated by summing aircraft totals","934, 1024,1036,1029, find  the missed data ?"
+197,CoT_Regression (Exp1->Exp2 R->W),Visual Perception & Counting,35,34,33,33,Misread y-axis values (median 33 vs GT 35),What is the median value of Japan graph from 2013 to 2015?
+129,CoT_Regression (Exp1->Exp2 R->W),Visual Perception & Counting,1,1,3,3,Counted 3 countries > 8 instead of 1,How many countries have Air and GHG emissions rate of more than 8?
+0,CoT_Regression (Exp1->Exp2 R->W),Reasoning / Arithmetic,91.1,91,50,50,Averaged all 4 bars (offline+online) instead of offline only,"What is the average percentage share from 2013 to 2018 in offline sales of jewelry, watches, and accessories retail sector in Germany?"
+5,Persistent_Failure (All Wrong),Visual Perception & Counting,3,2,2,2,Missed a plastic type < 30M tonnes (counted 2 vs 3),How many types of plastic had the production lower than 30 million tonnes?
+35,Persistent_Failure (All Wrong),Visual Perception & Counting,45,62,62,62,Read wrong bar/column (62 vs 45),What is the value of the largest 'Not at all' bar?
+124,Persistent_Failure (All Wrong),Visual Perception & Counting,-30.03,-1.74,1.54,1.44,Misread bar values and reversed subtraction sign,The shortest light blue bar minus the tallest blue bar yields what value??
+57,Persistent_Failure (All Wrong),Visual Perception & Counting,Yes,No,No,No,Misread green vs red bars across categories,"Say, Yes or No ,  Green bar is above red bar in all the category (x-axis)?"
+155,Persistent_Failure (All Wrong),Reasoning / Arithmetic,0.55,0.583333333,1:2.33,55:77:130,Applied flawed multi-country ratio formula,"What is the ratio of ordinary people in ukraine, lithuania , russia ?"
+217,Persistent_Failure (All Wrong),Target-Type Mismatch,Cash,23,3,3,"Found Cash has smallest diff (3%), but output '3'",Which payment method shows the smallest difference between how consumers can pay and how providers can receive payments?
+133,Persistent_Failure (All Wrong),Reasoning / Arithmetic,3,4,4,4,"Identified modes 65 & 68, but subtracted 69 - 65 = 4",What is the difference between the two modes?
+93,Persistent_Failure (All Wrong),Visual Perception & Counting,2,12,5,5,Counted 5 years > 30 instead of 2,In how many years the birth rate in China is greater than 30?
+188,Persistent_Failure (All Wrong),Self-Contradiction,Not worried at all,Not very worried,Not very worried,Somewhat worried,"Computed -1% for 'Not worried at all', output 'Somewhat worried'",Which opinion has a difference of 1% between them?
+53,Persistent_Failure (All Wrong),Self-Contradiction,"No, but I plan to soon",11,"No, and I don't plan to","No, and I don't plan to","Read 16% & 11%, checked wrong diff (57%) and kept wrong option","Which option has a difference of 5%, compared with yes?"
+205,Persistent_Failure (All Wrong),Visual Perception & Counting,Teal Blue,Teal,Green,Green,Identified Teal Blue bar as Green,What is the color of highest bar in the graph?
+19,Persistent_Failure (All Wrong),Reasoning / Arithmetic,4,3,3,3,"Listed 4 years > 400 in Step 2, but only counted 3 in Step 3",How many light blue bars exceeds 400 value?
+127,Persistent_Failure (All Wrong),Visual Perception & Counting,3,4,4,4,Counted 4 years Philippines < Nepal instead of 3,For how many years is the value of the Philippines lower than the one of Nepal?
