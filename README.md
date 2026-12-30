@@ -106,3 +106,9 @@ To diagnose _why_ reasoning and self-correction fail without cherry-picking, we 
 
 1. **Inference (Notebooks 01–04):** Designed to run end-to-end on a single free Google Colab T4 GPU (`torch>=2.1.0`, `transformers>=4.49.0`, `datasets>=2.18.0`, `accelerate>=0.27.0`, `qwen-vl-utils`). All runs use line-by-line JSONL checkpointing.
 2. **Analysis & Figures (Notebook 05):** Runs locally on CPU in seconds using `pandas`, `matplotlib`, and `numpy` directly on the saved `results/*.jsonl` files.
+
+---
+
+## Acknowledgments
+
+AI coding and writing assistance (Google Gemini) was used during this project for drafting experiment scripts, generating visualization code, and structuring documentation. All experimental runs, prompt iterations, result verification, and final repository reviews were conducted and validated by the author.
